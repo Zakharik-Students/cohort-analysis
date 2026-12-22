@@ -1,0 +1,6 @@
+.my_env/
+__pychache__/
+*.py[cod]
+.env
+data/*.csv
+output/

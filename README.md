@@ -1,6 +1,4 @@
-# Cohort-analysis
-
-A SQL and Python cohort analysis that track the share
+# Cohort-analysis A SQL and Python cohort analysis that track the share
 of customers who place a second order within
 30, 60, and 90 days of their first order.
 A heatmap compares results across monthly cohorts. 
@@ -27,6 +25,7 @@ A heatmap compares results across monthly cohorts.
     README.md
     .gitignore
     requirements.txt
+    .env.example
 
 
 # Requirements
